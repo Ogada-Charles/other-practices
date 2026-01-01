@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html> 
+<head>
+ <title>GRID</title>
+     <style>
+       .container{
+                 display:grid;
+                 grid-template-columns:repeat(2,1fr);
+                 grid-template-rows:auto;
+                 gap:50px;
+                }
+                  .imagebox{
+                            height:200px;
+                            width:250px;
+                           }
+      </style>
+</head>
+<body>
+ <div class="container">
+      <div><img src="images/lion.jpg" width="120" height="80" alt="lion"></div>
+      <div><img src="images/lion2.jpg"width="120" height="80" alt="lion2"></div>
+      <div><img src="images/tiger.jpg" width="120" height="80" alt="tiger"></div>
+      <div><img src="images/bunny.jpg" width="120" height="80" alt="bunny"></div>
+  </div>
+</body>
+</html>
